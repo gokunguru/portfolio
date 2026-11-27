@@ -1,11 +1,11 @@
-import { automationSkills, bouyguesStack, cloudSkills, networkSkills, repos } from './common'
+import { automationSkills, bouyguesStack, cloudSkills, networkSkills, openSourceRepos, repos } from './common'
 import type { Content } from './types'
 
 export const en: Content = {
   meta: {
     title: 'Kamil Mandi · Network & Security Automation',
     description:
-      'Kamil Mandi — Network & Security Automation · DevSecOps · Cloud. Engineering student at ESIEA and MSc Cybersecurity Management & Consulting (ESIEA × SKEMA).',
+      'Kamil Mandi — Network & Security Automation · Deterministic AI Agents · DevSecOps. Engineering student at ESIEA and MSc Cybersecurity Management & Consulting (ESIEA × SKEMA).',
   },
   a11y: {
     backToTop: 'Back to top',
@@ -23,14 +23,14 @@ export const en: Content = {
   },
   hero: {
     status: 'Open to a final-year internship — April 2027, Paris',
-    title: 'Network & Security Automation · DevSecOps · Cloud',
+    title: 'Network & Security Automation · AI Agents · DevSecOps',
     tagline:
-      'I automate networks and secure infrastructure — turning device configs, Linux hosts and cloud environments into code that can be audited, tested and validated in CI.',
+      'I automate networks and build deterministic security guardrails — turning device configs, YANG models, Linux hosts and AI agent workflows into code that is audited, dry-run tested and verified in CI.',
   },
   about: {
     text: [
       'Final-year engineering student at ESIEA (Software Engineering), currently completing an MSc in Cybersecurity Management & Consulting through a double degree with SKEMA Business School.',
-      'My work sits where networking, automation and security meet: multi-vendor network automation with Ansible and Python, infrastructure as code, and security controls built into the delivery pipeline.',
+      'My work sits where networking, security automation and trustworthy AI meet: multi-vendor Ansible and Python automation, IETF YANG open-source contributions, deterministic agent guardrails and DevSecOps pipelines.',
     ],
     extra: 'Founding member of the ESIEA Finance Club, for which I built the website.',
     path: [
@@ -81,17 +81,12 @@ export const en: Content = {
   ],
   projects: {
     featured: {
-      ...repos.ordocare,
-      award: 'Technical Award ESIEA 2026',
+      ...repos.netopsCopilot,
+      badge: 'v0.2.0 · IETF agmi measured · Meta Hackathon',
       description:
-        'Mobile app that digitizes medical prescriptions: OCR extraction, multilingual translation, medication reminders and history. React Native front end, Django REST API with JWT, and a FastAPI machine-learning service running TrOCR and NLLB-200, all containerized.',
+        'Network automation AI agent with deterministic safety guardrails: schema-validated intent parsing, offline vendor-grammar dry-run (Cisco IOS, Huawei VRP), independent reviewer escalation, human approval, proven rollback and an HMAC-SHA256 keyed, epoch-anchored audit journal (v0.2.0, all 10 tamper tests caught on the IETF agmi benchmark, 268 tests / 94.6% coverage). Verified push on a real Cisco Catalyst 8000.',
     },
     list: [
-      {
-        ...repos.netopsCopilot,
-        description:
-          'AI agent built for the Meta Global AI Developer Hackathon that turns a plain-language network request into validated multi-vendor configuration (Cisco IOS, Huawei VRP). Deterministic gate and dry-run, independent reviewer agent, human approval, proven rollback and hash-chained audit log. Verified push on a real Cisco Catalyst 8000.',
-      },
       {
         ...repos.compliance,
         description:
@@ -101,6 +96,11 @@ export const en: Content = {
         ...repos.zeroTrust,
         description:
           'Zero Trust AWS foundation in Terraform: segmented VPC, least-privilege security groups, ALB with WAF, VPC endpoints, KMS-encrypted logs, CloudTrail, GuardDuty and Security Hub, plus a threat model.',
+      },
+      {
+        ...repos.intentDrift,
+        description:
+          'Multi-agent evaluation harness measuring temporal intent drift across 5 agent handoffs on simulated router maintenance windows, comparing free-text handoffs against structured valid_until / revert contracts.',
       },
       {
         ...repos.hardening,
@@ -113,9 +113,37 @@ export const en: Content = {
           'Provisions EC2 instances with Terraform, then configures an Nginx load balancer, a Flask API and Prometheus, Alertmanager and Grafana monitoring with Ansible. Load-tested with Locust.',
       },
       {
-        ...repos.observability,
+        ...repos.ordocare,
+        award: 'Technical Award ESIEA 2026',
         description:
-          'Bootstraps a Raspberry Pi, installs Docker and deploys a Prometheus, Node Exporter and Grafana monitoring stack with Ansible.',
+          'Mobile app that digitizes medical prescriptions: OCR extraction, multilingual translation, medication reminders and history. React Native front end, Django REST API with JWT, and a FastAPI ML service (TrOCR, NLLB-200), containerized.',
+      },
+    ],
+    openSourceHeading: 'Open Source & IETF 127 Contributions',
+    openSource: [
+      {
+        ...openSourceRepos.sorespo,
+        badge: 'Merged · IETF 127 Hackathon',
+        description:
+          'Added Huawei NE40E 8.22.0 VRP support to StratoWeave SORESPO: 34 YANG modules, schema filtering, 3 RFS translations (BaseConfig, BBInterface, VrfInterface), offline tests and notconf lab validation.',
+      },
+      {
+        ...openSourceRepos.netcalyx,
+        badge: 'Approved (1/2) · 29/29 CI',
+        description:
+          'Updated the Rust YANG-Push telemetry parser and XML fixtures to align with IETF draft-ietf-nmop-yang-message-broker-integration (telemetry-message-06).',
+      },
+      {
+        ...openSourceRepos.ainetops,
+        badge: 'Open PR · AINETOPS',
+        description:
+          'Built the JSON Schema and RFC 8785 JCS / SHA-256 digest validator, test vectors and GitHub Actions CI workflow for IETF agentic network management interfaces.',
+      },
+      {
+        ...openSourceRepos.agmi,
+        badge: 'Open PR · IETF BMWG Scorecard',
+        description:
+          'Integrated NetOps Copilot’s HMAC-SHA256 keyed and epoch-anchored journal into the Agent Memory Integrity (agmi) conformance suite.',
       },
     ],
     more: 'More on GitHub',
@@ -125,7 +153,7 @@ export const en: Content = {
     { group: 'Automation & IaC', items: automationSkills },
     {
       group: 'Security',
-      items: ['Zero Trust', 'Linux hardening', 'Lynis', 'Fail2ban / auditd', 'tfsec', 'Checkov', 'gitleaks', 'Threat modeling', 'GRC'],
+      items: ['Zero Trust', 'Agent Guardrails', 'HMAC-SHA256 Logs', 'Linux hardening', 'Lynis', 'Fail2ban / auditd', 'tfsec / Checkov', 'gitleaks', 'GRC'],
     },
     { group: 'Cloud & Ops', items: cloudSkills },
   ],

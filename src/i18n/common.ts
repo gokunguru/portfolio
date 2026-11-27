@@ -5,7 +5,7 @@ export const common = {
   initials: 'KM',
   copyright: '© 2026 Kamil Mandi',
   github: { label: 'GitHub', url: 'https://github.com/gokunguru' },
-  linkedin: { label: 'LinkedIn', url: 'https://www.linkedin.com/in/kamil-mandi-b86aa3415/' },
+  linkedin: { label: 'LinkedIn', url: 'https://www.linkedin.com/in/kamil-mandi/' },
   terminal: {
     prompt: '$',
     command: 'ansible-playbook audit.yml',
@@ -22,7 +22,7 @@ export const repos = {
   netopsCopilot: {
     name: 'netops-copilot',
     repo: gh('netops-copilot'),
-    stack: ['Python', 'Muse Spark', 'FastAPI', 'HTMX', 'Netmiko', 'Ansible', 'Docker', 'GitHub Actions'],
+    stack: ['Python', 'Muse Spark', 'FastAPI', 'Netmiko', 'Ansible', 'HMAC-SHA256', 'Docker', 'GitHub Actions'],
   },
   ordocare: { name: 'OrdoCare', repo: gh('Ordocare'), stack: ['React Native', 'Django REST', 'FastAPI', 'TrOCR', 'NLLB-200', 'Docker'] },
   compliance: {
@@ -36,15 +36,38 @@ export const repos = {
     stack: ['Terraform', 'AWS', 'tfsec', 'Checkov', 'gitleaks'],
   },
   hardening: { name: 'audit-hardening', repo: gh('audit-hardening'), stack: ['Ansible', 'Lynis', 'Docker', 'GitHub Actions'] },
+  intentDrift: {
+    name: 'agent-intent-drift',
+    repo: gh('agent-intent-drift'),
+    stack: ['Python', 'Multi-Agent Systems', 'Structured Handoffs', 'pytest'],
+  },
   sre: { name: 'SRE-toolkit', repo: gh('SRE-toolkit'), stack: ['Terraform', 'Ansible', 'AWS', 'Prometheus', 'Grafana', 'Locust'] },
-  observability: {
-    name: 'automated-observability-monitoring-platform',
-    repo: gh('automated-observability-monitoring-platform'),
-    stack: ['Ansible', 'Docker', 'Prometheus', 'Grafana'],
+}
+
+export const openSourceRepos = {
+  sorespo: {
+    name: 'stratoweave/sorespo · PR #394',
+    repo: 'https://github.com/stratoweave/sorespo/pull/394',
+    stack: ['Acton', 'YANG / NETCONF', 'Huawei VRP', 'notconf', 'yanglint'],
+  },
+  netcalyx: {
+    name: 'network-analytics/NetCalyx · PR #121',
+    repo: 'https://github.com/network-analytics/NetCalyx/pull/121',
+    stack: ['Rust', 'YANG-Push', 'IETF NMOP', 'telemetry-message-06'],
+  },
+  ainetops: {
+    name: 'agentic-network-management/agent-schema-interfaces · PR #1',
+    repo: 'https://github.com/agentic-network-management/agent-schema-interfaces/pull/1',
+    stack: ['JSON Schema', 'JCS / SHA-256', 'Python', 'GitHub Actions'],
+  },
+  agmi: {
+    name: 'tech4biz-yasha/agent-memory-integrity · PR #17',
+    repo: 'https://github.com/tech4biz-yasha/agent-memory-integrity/pull/17',
+    stack: ['IETF BMWG agmi', 'HMAC-SHA256', 'Tamper Evidence', 'Python'],
   },
 }
 
 export const bouyguesStack = ['Ansible', 'Python', 'Cisco IOS', 'Huawei VRP', 'Ekinops']
-export const networkSkills = ['Cisco IOS', 'Huawei VRP', 'Ekinops', 'OSPF / EIGRP', 'VLAN / STP', 'DHCP', 'QoS / ACL', 'NAT', 'Containerlab', 'FRRouting']
-export const automationSkills = ['Ansible', 'Molecule', 'Python', 'Terraform', 'Jinja2', 'Bash', 'GitHub Actions', 'GitLab CI', 'Git']
+export const networkSkills = ['Cisco IOS', 'Huawei VRP', 'Ekinops', 'YANG / NETCONF', 'YANG-Push', 'OSPF / EIGRP', 'VLAN / STP', 'QoS / ACL', 'Containerlab', 'FRRouting']
+export const automationSkills = ['Ansible', 'Molecule', 'Python', 'FastAPI', 'Terraform', 'Jinja2', 'Bash', 'GitHub Actions', 'GitLab CI', 'Git']
 export const cloudSkills = ['AWS (VPC, EC2, IAM, WAF)', 'GuardDuty / CloudTrail', 'Azure', 'Docker', 'Nginx', 'Prometheus', 'Grafana', 'Alertmanager']

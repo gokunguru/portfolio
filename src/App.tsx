@@ -38,6 +38,7 @@ function ProjectCard({ p, wide = false }: { p: Project; wide?: boolean }) {
         <ArrowIcon />
       </div>
       {p.award && <p className="award">🏆 {p.award}</p>}
+      {p.badge && <p className="award">{p.badge}</p>}
       <p className="muted">{p.description}</p>
       <Stack items={p.stack} />
     </a>
@@ -142,6 +143,16 @@ export default function App() {
           <div className="grid">
             {t.projects.list.map((p, i) => (
               <Reveal key={p.name} delay={(i % 3) * 80}>
+                <ProjectCard p={p} />
+              </Reveal>
+            ))}
+          </div>
+          <Reveal>
+            <h3 className="subsection-title">{t.projects.openSourceHeading}</h3>
+          </Reveal>
+          <div className="duo">
+            {t.projects.openSource.map((p, i) => (
+              <Reveal key={p.name} delay={(i % 2) * 80}>
                 <ProjectCard p={p} />
               </Reveal>
             ))}

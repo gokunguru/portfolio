@@ -8,6 +8,7 @@ export type Project = {
   description: string
   stack: string[]
   award?: string
+  badge?: string
 }
 
 export type Content = {
@@ -22,7 +23,7 @@ export type Content = {
     path: { period: string; school: string; place: string; detail: string }[]
   }
   experience: { role: string; company: string; place: string; period: string; points: string[]; stack: string[] }[]
-  projects: { featured: Project; list: Project[]; more: string }
+  projects: { featured: Project; list: Project[]; openSourceHeading: string; openSource: Project[]; more: string }
   skills: { group: string; items: string[] }[]
   certifications: { heading: string; tag: string; items: { name: string; issuer: string }[] }
   languages: { heading: string; items: { name: string; level: string }[] }
