@@ -130,9 +130,9 @@ export const fr: Content = {
       },
       {
         ...openSourceRepos.netcalyx,
-        badge: 'Approuvée (1/2) · CI 29/29',
+        badge: 'Fusionnée · Hackathon IETF 127',
         description:
-          'Mise à jour du parseur Rust de télémétrie YANG-Push et des fixtures XML selon le draft IETF draft-ietf-nmop-yang-message-broker-integration (telemetry-message-06).',
+          'Mise à jour du parseur Rust de télémétrie YANG-Push et des fixtures XML selon le draft IETF draft-ietf-nmop-message-broker-telemetry-message-06.',
       },
       {
         ...openSourceRepos.ainetops,
