@@ -135,7 +135,7 @@ export const en: Content = {
       },
       {
         ...openSourceRepos.ainetops,
-        badge: 'Open PR · AINETOPS',
+        badge: 'Merged · AINETOPS · IETF 127',
         description:
           'Built the JSON Schema and RFC 8785 JCS / SHA-256 digest validator, test vectors and GitHub Actions CI workflow for IETF agentic network management interfaces.',
       },

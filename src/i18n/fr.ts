@@ -136,7 +136,7 @@ export const fr: Content = {
       },
       {
         ...openSourceRepos.ainetops,
-        badge: 'PR ouverte · AINETOPS',
+        badge: 'Fusionnée · AINETOPS · IETF 127',
         description:
           'Validation JSON Schema et digest JCS (RFC 8785) / SHA-256, vecteurs de test et workflow CI GitHub Actions pour les interfaces d’agents de gestion réseau à l’IETF.',
       },
