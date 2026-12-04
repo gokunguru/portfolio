@@ -141,7 +141,7 @@ export const en: Content = {
       },
       {
         ...openSourceRepos.agmi,
-        badge: 'Open PR · IETF BMWG Scorecard',
+        badge: 'Merged · IETF BMWG Scorecard',
         description:
           'Integrated NetOps Copilot’s HMAC-SHA256 keyed and epoch-anchored journal into the Agent Memory Integrity (agmi) conformance suite.',
       },
